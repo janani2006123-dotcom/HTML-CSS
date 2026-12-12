@@ -17,14 +17,6 @@ This repository contains my HTML and CSS practice files and mini projects as I l
 - Text styling
 - Basic webpage styling
 
-## 📁 Projects and Practice
-
-- **Amazon Clone Practice** – HTML webpage practice.
-- **Buttons** – Different button designs and styling.
-- **Text Styling** – Practicing text elements and CSS.
-- **Website** – Basic website structure.
-- **YouTube Clone Practice** – HTML layout practice.
-
 ## 🛠️ Technologies
 - HTML5
 - CSS3
